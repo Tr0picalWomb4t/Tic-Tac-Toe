@@ -31,6 +31,12 @@ java -cp bin Main
 
 > If you use an IDE like VS Code or IntelliJ, you can simply **run the main file** directly from the editor.
 
+## 💻 VS Code Tips
+
+For a **better reading experience** of the inline comments in the source code, install the **Better Comments** extension.
+
+> This extension is **not required** to run the game but makes the structured comments much more readable with color highlighting.
+
 ## 📌 Features
 
 * Classic two-player *Tic-Tac-Toe* gameplay
